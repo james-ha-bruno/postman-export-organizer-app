@@ -1,3 +1,4 @@
+[![Downloads](https://img.shields.io/github/downloads/james-ha-bruno/postman-export-organizer-app/total)](https://github.com/james-ha-bruno/postman-export-organizer-app/releases)
 # Postman Export Organizer
 
 A desktop app for analyzing and organizing Postman data exports. Import your Postman backup, connect your API key, and get a clear view of your collections and environments organized by workspace — with duplicate detection, member info, and structured export.
